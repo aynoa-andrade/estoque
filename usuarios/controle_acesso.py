@@ -1,4 +1,3 @@
-
 # controle_acesso.py
 # A classe ControleAcesso guarda os usuários e cuida do login.
 import secrets
