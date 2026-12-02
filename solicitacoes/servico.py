@@ -61,6 +61,11 @@ def aprovar(quem, numero):
 
     if erro:
         raise recusado(erro)
+
+    if erro:
+     raise recusado(erro)
+
+    repo.atualizar(solicitacao)
     return solicitacao.para_dicionario()
 
 def reprovar(quem, numero, motivo):
@@ -72,6 +77,8 @@ def reprovar(quem, numero, motivo):
 
     if erro:
         raise recusado(erro)
+    
+    repo.atualizar(solicitacao)
     return solicitacao.para_dicionario()
 
 def avancar(quem, numero):
@@ -83,6 +90,8 @@ def avancar(quem, numero):
 
     if erro:
         raise recusado(erro)
+    
+    repo.atualizar(solicitacao)
     return solicitacao.para_dicionario()
 
 
@@ -95,4 +104,6 @@ def cancelar(quem, numero, motivo):
 
     if erro:
         raise recusado(erro)
+
+    repo.atualizar(solicitacao)
     return solicitacao.para_dicionario()
